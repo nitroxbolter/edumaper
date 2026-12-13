@@ -8,6 +8,7 @@ Página estática de portfólio para publicar no GitHub Pages, Cloudflare Pages 
 - Menu para trabalhos, página de RME e ferramentas, e contato.
 - Galeria única com todas as imagens da raiz de `images`, setas de navegação e visualização ampliada.
 - Dois vídeos na página inicial, com setas para alternar entre eles.
+- Contador discreto de visitas no rodapé de todas as páginas, usando Visitor Badge.
 - Página `rme.html` com vitrine horizontal das imagens do RME personalizado.
 - Contatos por email e WhatsApp.
 

@@ -809,6 +809,7 @@ main > .tool-menu:first-child {
 
 .site-footer {
   justify-content: space-between;
+  flex-wrap: wrap;
   gap: 18px;
   padding: 32px 0 42px;
   border-top: 1px solid var(--line);
@@ -819,6 +820,19 @@ main > .tool-menu:first-child {
 .site-footer a {
   color: var(--brand);
   font-weight: 900;
+}
+
+.visitor-counter {
+  flex: 0 0 100%;
+  margin-top: -2px;
+  line-height: 0;
+  text-align: center;
+  opacity: 0.7;
+}
+
+.visitor-counter img {
+  display: inline-block;
+  max-width: 100%;
 }
 
 .lightbox {
@@ -1029,5 +1043,11 @@ main > .tool-menu:first-child {
   .site-footer {
     align-items: flex-start;
     flex-direction: column;
+  }
+
+  .visitor-counter {
+    align-self: center;
+    flex-basis: auto;
+    width: 100%;
   }
 }

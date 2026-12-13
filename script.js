@@ -1,6 +1,4 @@
 const yearElement = document.querySelector("#year");
-const tabs = document.querySelectorAll(".work-tab");
-const panels = document.querySelectorAll("[data-work-panel]");
 const lightbox = document.querySelector(".lightbox");
 const lightboxImage = lightbox?.querySelector("img");
 const closeLightboxButton = document.querySelector(".lightbox-close");
@@ -14,22 +12,6 @@ if (yearElement) {
   yearElement.textContent = new Date().getFullYear();
 }
 
-tabs.forEach((tab) => {
-  tab.addEventListener("click", () => {
-    const selectedWork = tab.dataset.work;
-
-    tabs.forEach((currentTab) => {
-      const isActive = currentTab === tab;
-      currentTab.classList.toggle("active", isActive);
-      currentTab.setAttribute("aria-selected", String(isActive));
-    });
-
-    panels.forEach((panel) => {
-      panel.classList.toggle("active", panel.dataset.workPanel === selectedWork);
-    });
-  });
-});
-
 document.querySelectorAll("[data-carousel]").forEach((carousel) => {
   const track = carousel.querySelector(".carousel-track");
   const previousButton = carousel.querySelector(".prev");
@@ -41,7 +23,7 @@ document.querySelectorAll("[data-carousel]").forEach((carousel) => {
 
 document.querySelectorAll(".gallery-image").forEach((button) => {
   button.addEventListener("click", () => {
-    const panel = button.closest("[data-work-panel]") || button.closest("[data-carousel]") || document;
+    const panel = button.closest("[data-carousel]") || document;
     const images = [...panel.querySelectorAll(".gallery-image img")];
     const selectedImage = button.querySelector("img");
 
@@ -49,6 +31,25 @@ document.querySelectorAll(".gallery-image").forEach((button) => {
     activeImageIndex = images.indexOf(selectedImage);
     openLightbox();
   });
+});
+
+document.querySelectorAll("[data-video-gallery]").forEach((gallery) => {
+  const videos = [...gallery.querySelectorAll("iframe")];
+  let activeVideoIndex = 0;
+
+  const showVideo = (direction) => {
+    const currentVideo = videos[activeVideoIndex];
+    currentVideo.hidden = true;
+    currentVideo.removeAttribute("src");
+
+    activeVideoIndex = (activeVideoIndex + direction + videos.length) % videos.length;
+    const nextVideo = videos[activeVideoIndex];
+    nextVideo.src = nextVideo.dataset.src;
+    nextVideo.hidden = false;
+  };
+
+  gallery.querySelector(".prev")?.addEventListener("click", () => showVideo(-1));
+  gallery.querySelector(".next")?.addEventListener("click", () => showVideo(1));
 });
 
 closeLightboxButton?.addEventListener("click", closeLightbox);
@@ -84,7 +85,9 @@ function moveCarousel(track, direction) {
     return;
   }
 
-  const scrollAmount = Math.max(track.clientWidth * 0.82, 280);
+  const scrollAmount = track.closest(".works-carousel")
+    ? track.clientWidth
+    : Math.max(track.clientWidth * 0.82, 280);
   track.scrollBy({
     left: scrollAmount * direction,
     behavior: "smooth",

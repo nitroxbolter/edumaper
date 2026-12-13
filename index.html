@@ -57,15 +57,29 @@
           <p class="eyebrow">Vídeo</p>
           <h2 id="video-title">Veja o mapa em movimento.</h2>
         </div>
-        <div class="video-frame">
-          <iframe
-            src="https://www.youtube-nocookie.com/embed/DCAR6YSOfcc"
-            title="Vídeo de apresentação dos mapas de Eduardo Gaier"
-            loading="lazy"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen
-          ></iframe>
+        <div class="video-gallery" data-video-gallery>
+          <button class="carousel-arrow prev" type="button" aria-label="Vídeo anterior">&lsaquo;</button>
+          <div class="video-frame">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/qmSUHQ8mzjk?start=57"
+              data-src="https://www.youtube-nocookie.com/embed/qmSUHQ8mzjk?start=57"
+              title="Vídeo principal de apresentação dos mapas de Eduardo Gaier"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+            <iframe
+              data-src="https://www.youtube-nocookie.com/embed/DCAR6YSOfcc"
+              title="Outro vídeo de apresentação dos mapas de Eduardo Gaier"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+              hidden
+            ></iframe>
+          </div>
+          <button class="carousel-arrow next" type="button" aria-label="Próximo vídeo">&rsaquo;</button>
         </div>
       </section>
 
@@ -118,109 +132,46 @@
       <section class="works section-band" id="trabalhos" aria-labelledby="trabalhos-title">
         <div class="section-heading">
           <p class="eyebrow">Trabalhos realizados</p>
-          <h2 id="trabalhos-title">Galeria por projeto</h2>
-          <p>
-            Use os botões para escolher um trabalho, navegue pelas setas e clique
-            em qualquer imagem para ampliar.
-          </p>
+          <h2 id="trabalhos-title">Galeria de mapas</h2>
         </div>
-
-        <div class="work-tabs" role="tablist" aria-label="Selecionar trabalho">
-          <button class="work-tab active" type="button" role="tab" aria-selected="true" data-work="naruto">
-            Naruto
-          </button>
-          <button class="work-tab" type="button" role="tab" aria-selected="false" data-work="nordot">
-            NordOT
-          </button>
-          <button class="work-tab" type="button" role="tab" aria-selected="false" data-work="rookland">
-            Rookland
-          </button>
-          <button class="work-tab" type="button" role="tab" aria-selected="false" data-work="tavern">
-            The Tavern
-          </button>
-        </div>
-
-        <div class="work-panels">
-          <article class="work-panel active" id="work-naruto" data-work-panel="naruto">
-            <div class="work-copy">
-              <span>Projeto</span>
-              <h3>Naruto</h3>
-              <p>Vilas, interiores, áreas arenosas e estruturas temáticas para servidores inspirados em Naruto.</p>
-            </div>
-            <div class="carousel" data-carousel>
-              <button class="carousel-arrow prev" type="button" aria-label="Imagem anterior">&lsaquo;</button>
-              <div class="carousel-track">
-                <button class="gallery-image" type="button"><img src="images/naruto.jpg" alt="Mapa temático Naruto" /></button>
-                <button class="gallery-image" type="button"><img src="images/naruto1.png" alt="Área temática Naruto 1" /></button>
-                <button class="gallery-image" type="button"><img src="images/Naruto2.png" alt="Área temática Naruto 2" /></button>
-                <button class="gallery-image" type="button"><img src="images/Naruto3.png" alt="Área temática Naruto 3" /></button>
-                <button class="gallery-image" type="button"><img src="images/naruto4.png" alt="Área temática Naruto 4" /></button>
-                <button class="gallery-image" type="button"><img src="images/naruto5.png" alt="Área temática Naruto 5" /></button>
-                <button class="gallery-image" type="button"><img src="images/naruto6.png" alt="Área temática Naruto 6" /></button>
-                <button class="gallery-image" type="button"><img src="images/naruto7.png" alt="Área temática Naruto 7" /></button>
-                <button class="gallery-image" type="button"><img src="images/naruto8.png" alt="Área temática Naruto 8" /></button>
-              </div>
-              <button class="carousel-arrow next" type="button" aria-label="Próxima imagem">&rsaquo;</button>
-            </div>
-          </article>
-
-          <article class="work-panel" id="work-nordot" data-work-panel="nordot">
-            <div class="work-copy">
-              <span>Projeto</span>
-              <h3>NordOT</h3>
-              <p>Áreas rochosas, cavernas, minas e ambientes subterrâneos para exploração.</p>
-            </div>
-            <div class="carousel" data-carousel>
-              <button class="carousel-arrow prev" type="button" aria-label="Imagem anterior">&lsaquo;</button>
-              <div class="carousel-track">
-                <button class="gallery-image" type="button"><img src="images/nordOt.png" alt="Mapa NordOT" /></button>
-                <button class="gallery-image" type="button"><img src="images/norot2.png" alt="Área NordOT 2" /></button>
-                <button class="gallery-image" type="button"><img src="images/nordot3.png" alt="Área NordOT 3" /></button>
-                <button class="gallery-image" type="button"><img src="images/nordot4.png" alt="Área NordOT 4" /></button>
-              </div>
-              <button class="carousel-arrow next" type="button" aria-label="Próxima imagem">&rsaquo;</button>
-            </div>
-          </article>
-
-          <article class="work-panel" id="work-rookland" data-work-panel="rookland">
-            <div class="work-copy">
-              <span>Projeto</span>
-              <h3>Rookland</h3>
-              <p>Cidades iniciais, construções, rotas e ambientes de fantasia com leitura clara para o jogador.</p>
-            </div>
-            <div class="carousel" data-carousel>
-              <button class="carousel-arrow prev" type="button" aria-label="Imagem anterior">&lsaquo;</button>
-              <div class="carousel-track">
-                <button class="gallery-image" type="button"><img src="images/rookland.png" alt="Mapa Rookland" /></button>
-                <button class="gallery-image" type="button"><img src="images/rookland1.png" alt="Área Rookland 1" /></button>
-                <button class="gallery-image" type="button"><img src="images/rookland2.png" alt="Área Rookland 2" /></button>
-                <button class="gallery-image" type="button"><img src="images/rookland4.jpg" alt="Área Rookland 4" /></button>
-                <button class="gallery-image" type="button"><img src="images/rookland5.png" alt="Área Rookland 5" /></button>
-                <button class="gallery-image" type="button"><img src="images/rookland6.png" alt="Área Rookland 6" /></button>
-                <button class="gallery-image" type="button"><img src="images/rookland%207.png" alt="Área Rookland 7" /></button>
-              </div>
-              <button class="carousel-arrow next" type="button" aria-label="Próxima imagem">&rsaquo;</button>
-            </div>
-          </article>
-
-          <article class="work-panel" id="work-tavern" data-work-panel="tavern">
-            <div class="work-copy">
-              <span>Projeto</span>
-              <h3>The Tavern</h3>
-              <p>Tavernas, docas, interiores e áreas congeladas com atmosfera medieval.</p>
-            </div>
-            <div class="carousel" data-carousel>
-              <button class="carousel-arrow prev" type="button" aria-label="Imagem anterior">&lsaquo;</button>
-              <div class="carousel-track">
-                <button class="gallery-image" type="button"><img src="images/tavern.png" alt="Interior de taverna medieval" /></button>
-                <button class="gallery-image" type="button"><img src="images/tavern1.png" alt="Área The Tavern 1" /></button>
-                <button class="gallery-image" type="button"><img src="images/tavern%202.png" alt="Docas e barco em área de taverna" /></button>
-                <button class="gallery-image" type="button"><img src="images/tavernbarco.png" alt="Área costeira com barco e píer" /></button>
-                <button class="gallery-image" type="button"><img src="images/taverngelo.png" alt="Mapa congelado com elementos de gelo" /></button>
-              </div>
-              <button class="carousel-arrow next" type="button" aria-label="Próxima imagem">&rsaquo;</button>
-            </div>
-          </article>
+        <div class="carousel works-carousel" data-carousel aria-label="Galeria de mapas">
+          <button class="carousel-arrow prev" type="button" aria-label="Imagem anterior">&lsaquo;</button>
+          <div class="carousel-track">
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem asldçlasd.png"><img src="images/asld%C3%A7lasd.png" alt="Mapa asldçlasd" decoding="async" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem cidade1.png"><img src="images/cidade1.png" alt="Mapa cidade1" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem civilizaços.png"><img src="images/civiliza%C3%A7os.png" alt="Mapa civilizaços" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem mapa002.png"><img src="images/mapa002.png" alt="Mapa mapa002" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem mapa003.png"><img src="images/mapa003.png" alt="Mapa mapa003" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem mapa1.png"><img src="images/mapa1.png" alt="Mapa mapa1" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem naruto.jpg"><img src="images/naruto.jpg" alt="Mapa naruto" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem Naruto2.png"><img src="images/Naruto2.png" alt="Mapa Naruto2" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem Naruto3.png"><img src="images/Naruto3.png" alt="Mapa Naruto3" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem naruto4.png"><img src="images/naruto4.png" alt="Mapa naruto4" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem naruto5.png"><img src="images/naruto5.png" alt="Mapa naruto5" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem naruto6.png"><img src="images/naruto6.png" alt="Mapa naruto6" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem naruto7.png"><img src="images/naruto7.png" alt="Mapa naruto7" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem naruto8.png"><img src="images/naruto8.png" alt="Mapa naruto8" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem nordOt.png"><img src="images/nordOt.png" alt="Mapa nordOt" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem nordot3.png"><img src="images/nordot3.png" alt="Mapa nordot3" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem nordot4.png"><img src="images/nordot4.png" alt="Mapa nordot4" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem norot2.png"><img src="images/norot2.png" alt="Mapa norot2" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem oasis.png"><img src="images/oasis.png" alt="Mapa oasis" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem pantano.png"><img src="images/pantano.png" alt="Mapa pantano" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem piramides.png"><img src="images/piramides.png" alt="Mapa piramides" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem remake thais.png"><img src="images/remake%20thais.png" alt="Mapa remake thais" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem rookland.png"><img src="images/rookland.png" alt="Mapa rookland" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem rookland1.png"><img src="images/rookland1.png" alt="Mapa rookland1" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem rookland4.jpg"><img src="images/rookland4.jpg" alt="Mapa rookland4" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem rookland5.png"><img src="images/rookland5.png" alt="Mapa rookland5" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem rookland6.png"><img src="images/rookland6.png" alt="Mapa rookland6" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem tavern 2.png"><img src="images/tavern%202.png" alt="Mapa tavern 2" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem tavern.png"><img src="images/tavern.png" alt="Mapa tavern" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem tavern1.png"><img src="images/tavern1.png" alt="Mapa tavern1" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem tavernbarco.png"><img src="images/tavernbarco.png" alt="Mapa tavernbarco" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem taverngelo.png"><img src="images/taverngelo.png" alt="Mapa taverngelo" decoding="async" loading="lazy" /></button>
+            <button class="gallery-image" type="button" aria-label="Ampliar imagem valinor.png"><img src="images/valinor.png" alt="Mapa valinor" decoding="async" loading="lazy" /></button>
+          </div>
+          <button class="carousel-arrow next" type="button" aria-label="Próxima imagem">&rsaquo;</button>
         </div>
       </section>
 
